@@ -2,3 +2,7 @@ __pycache__/
 *.pyc
 .ipynb_checkpoints/
 *.h5
+*.keras
+Tokenizer.pkl
+training_history.csv
+confusion_matrix.png
